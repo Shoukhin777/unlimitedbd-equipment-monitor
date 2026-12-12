@@ -1,0 +1,18 @@
+# UnlimitedBD Equipment Monitor
+
+> Perform bounded operator-authorized HTTPS health checks for network equipment with per-device timing, expected HTTP status and optional certificate trust configuration.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Symbolic labels, explicit approved HTTPS origins and simple fixed health paths; fixture observations or opt-in network checks.
+
+Outputs: Per-device reachability status and observed latency without response bodies.
+
+Limits: Vendor-neutral HTTPS only, not a Xiaomi/Aruba proprietary API or network scanner. No login, credential discovery, redirect following or changes. Authorized device endpoints must be configured explicitly.

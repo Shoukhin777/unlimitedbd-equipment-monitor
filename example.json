@@ -1,0 +1,28 @@
+{
+  "devices": [
+    {
+      "id": "device-a",
+      "origin": "https://example.test",
+      "path": "/health",
+      "expected": 200
+    },
+    {
+      "id": "device-b",
+      "origin": "https://example.test",
+      "path": "/status",
+      "expected": 200
+    }
+  ],
+  "observations": [
+    {
+      "id": "device-a",
+      "status": 200,
+      "elapsed_ms": 10
+    },
+    {
+      "id": "device-b",
+      "status": 503,
+      "elapsed_ms": 20
+    }
+  ]
+}

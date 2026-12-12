@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-equipment-monitor",
+  "title": "UnlimitedBD Equipment Monitor",
+  "summary": "Perform bounded operator-authorized HTTPS health checks for network equipment with per-device timing, expected HTTP status and optional certificate trust configuration.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Symbolic labels, explicit approved HTTPS origins and simple fixed health paths; fixture observations or opt-in network checks.",
+    "outputs": "Per-device reachability status and observed latency without response bodies.",
+    "limitations": "Vendor-neutral HTTPS only, not a Xiaomi/Aruba proprietary API or network scanner. No login, credential discovery, redirect following or changes. Authorized device endpoints must be configured explicitly."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "equipment-monitoring",
+    "https",
+    "health-check",
+    "networking",
+    "observability",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#EquipmentMonitoring",
+    "#Https",
+    "#HealthCheck",
+    "#Networking",
+    "#Observability",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Perform bounded operator-authorized HTTPS health checks for network equipment with per-device timing, expected HTTP status and optional certificate trust configuration. Inputs: Symbolic labels, explicit approved HTTPS origins and simple fixed health paths; fixture observations or opt-in network checks. Outputs: Per-device reachability status and observed latency without response bodies. Limits: Vendor-neutral HTTPS only, not a Xiaomi/Aruba proprietary API or network scanner. No login, credential discovery, redirect following or changes. Authorized device endpoints must be configured explicitly.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}
